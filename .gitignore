@@ -1,0 +1,23 @@
+# 本地临时工作文件
+_work*/
+review/
+*.log
+*.tmp
+*.bak
+~$*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 依赖与构建产物（当前项目不需要）
+node_modules/
+dist/
+
+# 原始题目/答案文件，不随站点发布
+*.pdf
+*.doc
+*.docx
